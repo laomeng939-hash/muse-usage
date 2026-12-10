@@ -1,1 +1,8 @@
-{"reset_text":"12月13日 22:58 重置","reset_time":"2026-12-13T22:58:00+08:00","token_pool_remaining_pct":98,"updated_at":"2026-12-10T04:15:18+08:00","weekly_remaining_pct":0,"weekly_used_pct":100}
+{
+  "weekly_remaining_pct": 0,
+  "weekly_used_pct": 100,
+  "reset_time": "2026-12-13T22:58:00+08:00",
+  "reset_text": "12月13日 22:58 重置",
+  "token_pool_remaining_pct": 97,
+  "updated_at": "2026-12-10T10:44:16+08:00"
+}
